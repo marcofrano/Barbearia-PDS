@@ -1,0 +1,28 @@
+# Dependências
+node_modules/
+
+# Banco SQLite local (cada um gera o seu com schema.sql + seed.js)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Build do frontend
+dist/
+build/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+*.log
+
+# Editor / SO
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

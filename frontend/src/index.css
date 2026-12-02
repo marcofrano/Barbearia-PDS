@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #222;
+  background: #f5f5f5;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  padding: 12px 24px;
+  background: #222;
+  color: #fff;
+}
+
+.menu a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.menu a.active {
+  color: #fff;
+  font-weight: bold;
+}
+
+.menu-sair {
+  margin-left: auto;
+  padding: 6px 12px;
+  border: 1px solid #666;
+  border-radius: 4px;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.pagina-auth {
+  max-width: 400px;
+  margin: 40px auto 0;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 400px;
+}
+
+.formulario label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-weight: 600;
+}
+
+.formulario input,
+.formulario select {
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font: inherit;
+  font-weight: normal;
+}
+
+.formulario button {
+  padding: 10px;
+  border: 0;
+  border-radius: 4px;
+  background: #222;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.formulario button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.erro {
+  color: #c62828;
+  margin: 0;
+}
+
+.sucesso {
+  color: #2e7d32;
+  margin: 0;
+}
+
+.status-api {
+  color: #666;
+  font-size: 0.9em;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.tabela th,
+.tabela td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.tabela th {
+  background: #eee;
+  font-weight: 600;
+}
+
+/* Atendimento cancelado continua na fila, mas apagado e riscado */
+.tabela tr.cancelado td {
+  color: #888;
+  text-decoration: line-through;
+}
+
+.status {
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #eee;
+}
+
+.status-em-atendimento {
+  background: #fff3cd;
+}
+
+.status-concluído {
+  background: #d4edda;
+}
